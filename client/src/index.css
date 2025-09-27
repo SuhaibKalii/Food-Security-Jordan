@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.5rem;
+  --font-sans: 'Inter', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+  
+  /* Light mode colors */
+  --background: hsl(44, 20%, 96%);
+  --foreground: hsl(120, 8%, 15%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(120, 8%, 15%);
+  --primary: hsl(132, 25%, 35%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(44, 25%, 88%);
+  --secondary-foreground: hsl(120, 8%, 15%);
+  --muted: hsl(44, 15%, 92%);
+  --muted-foreground: hsl(120, 4%, 45%);
+  --accent: hsl(132, 15%, 85%);
+  --accent-foreground: hsl(132, 25%, 35%);
+  --border: hsl(44, 20%, 85%);
+  --input: hsl(44, 20%, 85%);
+  --ring: hsl(132, 25%, 35%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(120, 8%, 15%);
+}
+
+.dark {
+  --background: hsl(120, 15%, 8%);
+  --foreground: hsl(44, 20%, 92%);
+  --card: hsl(120, 12%, 12%);
+  --card-foreground: hsl(44, 20%, 92%);
+  --primary: hsl(132, 25%, 45%);
+  --primary-foreground: hsl(120, 15%, 8%);
+  --secondary: hsl(44, 15%, 15%);
+  --secondary-foreground: hsl(44, 20%, 92%);
+  --muted: hsl(120, 8%, 20%);
+  --muted-foreground: hsl(44, 15%, 65%);
+  --accent: hsl(132, 15%, 25%);
+  --accent-foreground: hsl(132, 25%, 85%);
+  --border: hsl(120, 8%, 25%);
+  --input: hsl(120, 8%, 25%);
+  --ring: hsl(132, 25%, 45%);
+  --popover: hsl(120, 12%, 12%);
+  --popover-foreground: hsl(44, 20%, 92%);
+}
+
+.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease-out;
+}
+
+.splash-screen.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.logo-animation {
+  width: 120px;
+  height: 120px;
+  border: 4px solid var(--primary-foreground);
+  border-top: 4px solid transparent;
+  border-radius: 50%;
+  animation: spin 2s linear infinite;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.logo-animation::before {
+  content: '🌾';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.section-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.dark .section-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.chart-container {
+  position: relative;
+  height: 400px;
+  margin: 20px 0;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}

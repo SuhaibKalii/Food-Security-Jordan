@@ -1,0 +1,213 @@
+{
+  "statistics": {
+    "overview": {
+      "agricultureGDP": 2.3,
+      "waterUsedInAgriculture": 55,
+      "perCapitaWaterShare": 145,
+      "agriculturalWorkers": 1200000
+    },
+    "agricultureTypes": {
+      "rainfed": 45,
+      "irrigated": 35,
+      "greenhouse": 15,
+      "vertical": 5
+    },
+    "waterUsage": {
+      "agriculture": 55,
+      "municipal": 35,
+      "industry": 7,
+      "tourism": 3
+    },
+    "regionalData": [
+      {
+        "region": {"en": "Jordan Valley", "ar": "وادي الأردن"},
+        "mainCrop": {"en": "Tomatoes", "ar": "طماطم"},
+        "area": "12,500",
+        "yield": "89,000"
+      },
+      {
+        "region": {"en": "Northern Highlands", "ar": "المرتفعات الشمالية"},
+        "mainCrop": {"en": "Wheat", "ar": "قمح"},
+        "area": "35,200",
+        "yield": "45,600"
+      },
+      {
+        "region": {"en": "Eastern Desert", "ar": "الصحراء الشرقية"},
+        "mainCrop": {"en": "Barley", "ar": "شعير"},
+        "area": "8,900",
+        "yield": "12,300"
+      }
+    ]
+  },
+  "crops": [
+    {
+      "id": "wheat",
+      "name": {"en": "Wheat", "ar": "القمح"},
+      "description": {"en": "Main cereal crop grown in rainfed areas, essential for food security.", "ar": "المحصول الحبوبي الرئيسي المزروع في المناطق البعلية، ضروري للأمن الغذائي."},
+      "category": "cereals",
+      "season": {"en": "Winter", "ar": "شتاء"},
+      "area": "35,000 ha",
+      "status": {"en": "Abundant", "ar": "وفير"},
+      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "tomatoes",
+      "name": {"en": "Tomatoes", "ar": "الطماطم"},
+      "description": {"en": "High-value vegetable crop grown primarily in the Jordan Valley with intensive irrigation.", "ar": "محصول خضار عالي القيمة يُزرع بشكل أساسي في وادي الأردن بالري المكثف."},
+      "category": "vegetables",
+      "season": {"en": "Year-round", "ar": "على مدار السنة"},
+      "area": "12,500 ha",
+      "status": {"en": "Commercial", "ar": "تجاري"},
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "olives",
+      "name": {"en": "Olives", "ar": "الزيتون"},
+      "description": {"en": "Traditional tree crop well-adapted to Mediterranean climate, important for oil production.", "ar": "محصول شجري تقليدي متكيف جيداً مع المناخ المتوسطي، مهم لإنتاج الزيت."},
+      "category": "fruits",
+      "season": {"en": "Autumn", "ar": "خريف"},
+      "area": "58,000 ha",
+      "status": {"en": "Traditional", "ar": "تقليدي"},
+      "image": "https://images.unsplash.com/photo-1580281657702-257584239a55?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "barley",
+      "name": {"en": "Barley", "ar": "الشعير"},
+      "description": {"en": "Drought-tolerant cereal crop suitable for marginal lands and livestock feed.", "ar": "محصول حبوبي مقاوم للجفاف مناسب للأراضي الهامشية وعلف الماشية."},
+      "category": "cereals",
+      "season": {"en": "Winter", "ar": "شتاء"},
+      "area": "15,200 ha",
+      "status": {"en": "Moderate", "ar": "متوسط"},
+      "image": "https://images.unsplash.com/photo-1509439581779-6298f75bf6e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "cucumbers",
+      "name": {"en": "Cucumbers", "ar": "الخيار"},
+      "description": {"en": "Popular vegetable crop grown in protected cultivation systems for domestic and export markets.", "ar": "محصول خضار شائع يُزرع في أنظمة الزراعة المحمية للأسواق المحلية والتصدير."},
+      "category": "vegetables",
+      "season": {"en": "Spring/Summer", "ar": "ربيع/صيف"},
+      "area": "3,800 ha",
+      "status": {"en": "Export", "ar": "تصدير"},
+      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "citrus",
+      "name": {"en": "Citrus Fruits", "ar": "الحمضيات"},
+      "description": {"en": "Premium fruit crops including oranges and lemons grown in the Jordan Valley.", "ar": "محاصيل فاكهة ممتازة تشمل البرتقال والليمون المزروعة في وادي الأردن."},
+      "category": "fruits",
+      "season": {"en": "Winter", "ar": "شتاء"},
+      "area": "4,200 ha",
+      "status": {"en": "Premium", "ar": "ممتاز"},
+      "image": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    }
+  ],
+  "plants": [
+    {
+      "id": "black-iris",
+      "name": {"en": "Black Iris", "ar": "السوسن الأسود"},
+      "description": {"en": "Jordan's national flower, a rare and endangered species found in specific mountain regions.", "ar": "الزهرة الوطنية للأردن، نوع نادر ومهدد بالانقراض يوجد في مناطق جبلية محددة."},
+      "category": "endangered",
+      "habitat": {"en": "Mountain slopes", "ar": "المنحدرات الجبلية"},
+      "status": {"en": "Endangered", "ar": "مهدد بالانقراض"},
+      "bloom": {"en": "March-April", "ar": "مارس-أبريل"},
+      "image": "https://images.unsplash.com/photo-1463171379579-3fdfb86d6285?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "wild-wheat",
+      "name": {"en": "Wild Wheat", "ar": "القمح البري"},
+      "description": {"en": "Ancestor of cultivated wheat, important for genetic diversity and crop improvement programs.", "ar": "سلف القمح المزروع، مهم للتنوع الجيني وبرامج تحسين المحاصيل."},
+      "category": "rare",
+      "habitat": {"en": "Oak forests", "ar": "غابات البلوط"},
+      "status": {"en": "Rare", "ar": "نادر"},
+      "importance": {"en": "Genetic resource", "ar": "مورد جيني"},
+      "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "wild-almond",
+      "name": {"en": "Wild Almond", "ar": "اللوز البري"},
+      "description": {"en": "Native wild tree species, important for ecosystem stability and soil conservation.", "ar": "نوع شجري بري محلي، مهم لاستقرار النظام البيئي والحفاظ على التربة."},
+      "category": "native",
+      "habitat": {"en": "Rocky slopes", "ar": "المنحدرات الصخرية"},
+      "status": {"en": "Native", "ar": "محلي"},
+      "importance": {"en": "Erosion control", "ar": "مكافحة التآكل"},
+      "image": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "wild-sage",
+      "name": {"en": "Wild Sage", "ar": "الميرمية البرية"},
+      "description": {"en": "Aromatic medicinal plant widely distributed across Jordan's mountainous regions.", "ar": "نبات طبي عطري منتشر على نطاق واسع في المناطق الجبلية الأردنية."},
+      "category": "native",
+      "habitat": {"en": "Mediterranean hills", "ar": "التلال المتوسطية"},
+      "status": {"en": "Native", "ar": "محلي"},
+      "importance": {"en": "Medicinal", "ar": "طبي"},
+      "image": "https://images.unsplash.com/photo-1506629905814-b19e2cd2eea5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "desert-rose",
+      "name": {"en": "Desert Rose", "ar": "وردة الصحراء"},
+      "description": {"en": "Succulent plant adapted to arid conditions, known for its beautiful pink flowers.", "ar": "نبات عصاري متكيف مع الظروف الجافة، معروف بأزهاره الوردية الجميلة."},
+      "category": "rare",
+      "habitat": {"en": "Desert areas", "ar": "المناطق الصحراوية"},
+      "status": {"en": "Rare", "ar": "نادر"},
+      "importance": {"en": "Drought tolerant", "ar": "مقاوم للجفاف"},
+      "image": "https://images.unsplash.com/photo-1533628635777-112b2239b1c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    },
+    {
+      "id": "wild-olive",
+      "name": {"en": "Wild Olive", "ar": "الزيتون البري"},
+      "description": {"en": "Ancestor of cultivated olives, important for genetic conservation and wild ecosystem.", "ar": "سلف الزيتون المزروع، مهم للحفظ الجيني والنظام البيئي البري."},
+      "category": "native",
+      "habitat": {"en": "Mediterranean maquis", "ar": "أحراش البحر المتوسط"},
+      "status": {"en": "Native", "ar": "محلي"},
+      "importance": {"en": "Ecosystem keystone", "ar": "حجر الأساس البيئي"},
+      "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+    }
+  ],
+  "diseases": [
+    {
+      "id": "root-knot-nematodes",
+      "name": {"en": "Root-knot Nematodes", "ar": "نيماتودا تعقد الجذور"},
+      "description": {"en": "Microscopic roundworms that attack plant roots, causing significant damage to vegetables and fruit crops.", "ar": "ديدان مجهرية تهاجم جذور النباتات، مما يسبب أضراراً كبيرة للخضروات ومحاصيل الفاكهة."},
+      "symptoms": [
+        {"en": "Stunted growth", "ar": "نمو محدود"},
+        {"en": "Yellowing leaves", "ar": "اصفرار الأوراق"},
+        {"en": "Root galls", "ar": "أورام الجذور"}
+      ],
+      "management": [
+        {"en": "Crop rotation", "ar": "دورة المحاصيل"},
+        {"en": "Soil solarization", "ar": "التشميس الشمسي للتربة"},
+        {"en": "Resistant varieties", "ar": "أصناف مقاومة"}
+      ]
+    },
+    {
+      "id": "gray-mold",
+      "name": {"en": "Gray Mold (Botrytis)", "ar": "العفن الرمادي (البوتريتيس)"},
+      "description": {"en": "Fungal disease that thrives in humid conditions, affecting flowers, fruits, and leaves of many crops.", "ar": "مرض فطري ينمو في الظروف الرطبة، ويؤثر على أزهار وثمار وأوراق العديد من المحاصيل."},
+      "conditions": [
+        {"en": "High humidity", "ar": "رطوبة عالية"},
+        {"en": "Cool temperatures", "ar": "درجات حرارة باردة"},
+        {"en": "Poor ventilation", "ar": "تهوية ضعيفة"}
+      ],
+      "control": [
+        {"en": "Improve airflow", "ar": "تحسين تدفق الهواء"},
+        {"en": "Reduce humidity", "ar": "تقليل الرطوبة"},
+        {"en": "Fungicide treatment", "ar": "معالجة بمبيدات الفطريات"}
+      ]
+    },
+    {
+      "id": "cucumber-mosaic-virus",
+      "name": {"en": "Cucumber Mosaic Virus", "ar": "فيروس موزاييك الخيار"},
+      "description": {"en": "Viral disease transmitted by aphids, causing mottled patterns on leaves and reduced fruit quality.", "ar": "مرض فيروسي ينتقل عن طريق حشرات المن، يسبب أنماط مرقطة على الأوراق ويقلل من جودة الثمار."},
+      "transmission": [
+        {"en": "Aphid vectors", "ar": "ناقلات المن"},
+        {"en": "Infected seeds", "ar": "بذور مصابة"},
+        {"en": "Mechanical spread", "ar": "انتشار ميكانيكي"}
+      ],
+      "prevention": [
+        {"en": "Aphid control", "ar": "مكافحة المن"},
+        {"en": "Clean tools", "ar": "أدوات نظيفة"},
+        {"en": "Resistant varieties", "ar": "أصناف مقاومة"}
+      ]
+    }
+  ]
+}
