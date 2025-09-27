@@ -1,0 +1,91 @@
+# 🌐 Website Generation Prompt
+
+Build a **responsive bilingual website (Arabic & English)** about **Food Security in Jordan** using **only 3 core languages: HTML, CSS, and JavaScript (Vanilla)** — no frameworks or extra libraries (except Chart.js for charts).  
+
+---
+
+## 📖 Website Topic & Content (Important Context)
+
+The website must focus on **Food Security in Jordan**. Here is a concise overview of the topic to guide the content:
+
+Jordan is one of the most water-scarce countries in the world. The per capita share of water is far below the global water poverty line. Although agriculture consumes more than half of the water resources, its contribution to GDP is limited, creating major challenges for food security.
+
+### Key Points:
+- **Types of Agriculture:**
+  - Rainfed agriculture (wheat, barley, legumes).
+  - Irrigated agriculture (vegetables and fruits in the Jordan Valley).
+- **Irrigation Systems:**
+  - Surface irrigation, sprinklers, drip irrigation.
+  - Modern techniques: wastewater reuse and rainwater harvesting.
+- **Crops and Plants:**
+  - Main crops: wheat, barley, olives, tomatoes, cucumbers, citrus.
+  - Rare/endangered plants: Black Iris (national flower), wild wheat, wild almond.
+- **Vertical Farming & Innovation:**
+  - Hydroponics, Aeroponics.
+  - Initiatives: “Ardi” project, “Habaq” women cooperative, “GreenSpin” system to reduce water use.
+- **Plant Diseases:**
+  - Root-knot nematodes, gray mold, viruses such as cucumber mosaic virus.
+  - These cause significant losses and require integrated pest management strategies.
+- **Challenges & Opportunities:**
+  - Challenges: water scarcity, climate change, soil erosion.
+  - Opportunities: smart agriculture, modern technology, support for women & youth cooperatives.
+
+---
+
+## 📑 Pages & Structure
+- **Home Page** with a splash screen animation (logo or loading effect) before showing content.
+- **6 sub-pages** (linked from the homepage):
+  1. Statistics on agriculture types in Jordan
+  2. Irrigation systems in Jordan
+  3. Available or rare crops
+  4. Available or rare plants
+  5. Vertical farming
+  6. Plant diseases
+- A simple **input form page** to submit suggestions or notes about food security.
+
+---
+
+## 🎨 Design & Styling
+- **Responsive design** (desktop + mobile).
+- **Color theme:** green (`#3A7D44`) and beige (`#F5F5DC`).
+- **Light/Dark mode toggle**.
+- Clean, modern, and visually appealing layout.
+
+---
+
+## 📊 Data & Interactivity
+- Use a **local JSON file** (or JS object) to store and display data (no database needed).
+- Display **statistics using Chart.js** (bar, pie, or line charts).
+- Implement **search & filter system** to allow users to filter/search crops/plants by type or rarity.
+- Add **language toggle button** (Arabic ↔ English).
+
+---
+
+## ✨ Extra Features
+- **Splash screen animation**: simple animated logo or loading spinner before homepage loads.
+- **Form validation**: the suggestion form should validate input before submission.
+- **Smooth transitions & animations** when navigating between pages.
+
+---
+
+## 📂 Technical Notes
+- Use only **HTML, CSS, and Vanilla JavaScript** (no React, no frameworks).
+- Store site data in a **local JSON file**.
+- Use **Chart.js** for statistics.
+- Code must be structured and clean, with comments explaining sections.
+
+---
+
+## ✅ Deliverables
+- A **fully functional website** meeting all requirements.
+- Source code organized into folders:
+  - `/index.html` (homepage with splash screen)
+  - `/pages/` (subpages: stats, irrigation, crops, plants, vertical-farming, diseases, form)
+  - `/assets/` (images, icons, styles, animations)
+  - `/data/` (local JSON data file)
+  - `/scripts/` (JavaScript: chart logic, search/filter, translation, form handling)
+
+---
+
+📌 **Important:**  
+The site must be bilingual (Arabic/English), responsive, have light/dark mode, charts from Chart.js, JSON-based data, search & filter, splash screen animation, and green/beige theme.
